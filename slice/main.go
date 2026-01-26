@@ -14,5 +14,4 @@ func main() {
 	fmt.Printf("HighPerformanceDelete删除后: %v (len=%d, cap=%d)\n\n", highNum, len(highNum), cap(highNum))
 
 	fmt.Println("=== 缩容机制测试 ===")
-	ShrinkTest()
 }
